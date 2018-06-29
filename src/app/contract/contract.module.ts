@@ -6,8 +6,6 @@ import { MatExpansionModule } from '@angular/material/expansion';
 
 import { ContractsComponent } from './contracts/contracts.component';
 import { ContractComponent } from './contract/contract.component';
-import { Contracts1Component } from './contracts1/contracts1.component';
-import { Contract1Component } from './contract1/contract1.component';
 
 @NgModule({
   imports: [
@@ -18,9 +16,7 @@ import { Contract1Component } from './contract1/contract1.component';
   ],
   declarations: [
     ContractsComponent,
-    ContractComponent,
-    Contracts1Component,
-    Contract1Component
+    ContractComponent
   ]
 })
 export class ContractModule { }
